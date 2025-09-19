@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Board</title>
+</head>
+<body>
+    <table style="width: 270px; height: 270px; border: 0; border-collapse: collapse;">
+        <script>
+            let rows = 8;  
+            let cols = 8;  
+           
+            for (let i = 0; i < rows; i++) {
+                document.write('<tr>');  
+
+                
+                for (let j = 0; j < cols; j++) {
+                  
+                    if ((i + j) % 2 === 0) {
+                        document.write('<td style="width: 30px; height: 30px; background-color: #FFFFFF;"></td>');  
+                    } else {
+                        document.write('<td style="width: 30px; height: 30px; background-color: #000000;"></td>');  
+                    }
+                }
+
+                document.write('</tr>'); 
+            }
+        </script>
+    </table>
+</body>
+</html>
